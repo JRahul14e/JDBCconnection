@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Form</title>
+</head>
+<body>
+<form >
+<label>Name:</label><input type="text" placeholder="Enter your name" required><br><br>
+<label>Email:</label><input type="email" placeholder="enter your e-mail" required><br><br>
+<label>Password:</label><input type="password" placeholder="setpassword" required><br><br>
+<label>Gender</label>
+Male:<input type="radio" name="Gender"><br>
+Female:<input type="radio" name="Gender"><br><br>
+<label>Date of Birth</label><input type="date"><br><br>
+Country:
+<select>
+<option>India</option>
+<option>USA</option>
+<option>UK</option>
+</select><br><br>
+<input type="submit" value="Register">
+</form>
+</body>
+</html>

@@ -1,0 +1,10 @@
+package com.payrollmanagementsystem.PayrollManagementSystem;
+
+public class InvalidTaxException {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

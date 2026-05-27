@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login page</title>
+</head>
+<body>
+<h1>Student Login </h1>
+<form action="LoginServlet" method="post">
+Email:
+<input type="text" name="email"><br><br>
+Password:
+<input type="password" name="password"><br><br>
+<input type="submit" value="Login">
+</form>
+</body>
+</html>
